@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1c50">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Một chút Giáng sinh gửi em ♡</title>
+  <meta name="description" content="Có một lá thư nhỏ chờ em dưới trời tuyết đêm Giáng sinh.">
+  <link rel="icon" href="heart.svg">
+  <link rel="preload" href="script.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <main>
+    <picture class="scene">
+      <source media="(max-aspect-ratio: 4/5)" srcset="portrait.webp">
+      <img src="noel.webp" fetchpriority="high" alt="Hai chú gấu trắng quấn chung khăn đỏ, ngồi tựa vào nhau bên cây thông và căn nhà nhỏ phủ tuyết.">
+    </picture>
+    <canvas aria-hidden="true"></canvas>
+    <header>
+      <time datetime="2026-12-24">
+        <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <g id="crystal"><path d="M16 1v30M12 5l4 4 4-4M12 27l4-4 4 4"/></g>
+          <use href="#crystal" transform="rotate(60 16 16)"/><use href="#crystal" transform="rotate(120 16 16)"/>
+          <path d="m16 11 4.33 2.5v5L16 21l-4.33-2.5v-5Z"/>
+        </svg>
+        24.12.2026
+      </time>
+      <button id="sound" aria-label="Bật nhạc" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+          <path d="M9 17V5l11-2v12M9 9l11-2"/>
+          <ellipse cx="6" cy="17.5" rx="3" ry="2.5" fill="currentColor"/>
+          <ellipse cx="17" cy="15.5" rx="3" ry="2.5" fill="currentColor"/>
+          <path class="slash" d="M3 3l18 18" stroke-width="2"/>
+        </svg>
+      </button>
+    </header>
+    <section class="greeting">
+      <h1 lang="en">Merry <span>Christmas</span></h1>
+      <p>Gửi em chút ấm áp từ xa <img src="heart.svg" alt=""></p>
+      <button id="read" class="red" aria-haspopup="dialog">
+        <svg viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="3" width="24" height="18" rx="3"/>
+          <path d="m3 5 11 8L25 5M3 19l7-7m15 7-7-7"/>
+          <path fill="currentColor" stroke="#bc2536" stroke-width="1" d="M14 17c-2-2-6-4-6-7a3.3 3.3 0 0 1 6-1.8A3.3 3.3 0 0 1 20 10c0 3-4 5-6 7Z"/>
+        </svg>
+        Mở thư của anh
+      </button>
+    </section>
+    <button id="bears" aria-label="Chạm vào đôi gấu để thả tim"></button>
+    <div id="reply" role="status"></div>
+  </main>
+  <dialog id="letter" aria-labelledby="salutation">
+    <article>
+      <button id="letterSound" aria-label="Bật nhạc" aria-pressed="false"></button>
+      <button id="close" aria-label="Đóng thư" autofocus>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
+      </button>
+      <svg class="holly" viewBox="0 0 90 44" aria-hidden="true">
+        <path fill="#28604a" d="M42 27Q32 29 28 35Q22 25 12 28Q15 17 2 10Q18 14 23 5Q28 15 37 12Q36 21 42 27ZM48 27Q59 28 63 35Q68 25 78 28Q74 17 88 10Q72 14 67 5Q62 15 53 12Q54 21 48 27Z"/>
+        <path d="M15 16Q30 19 43 29M75 16Q60 19 47 29" fill="none" stroke="#9eb674" stroke-width="1.6"/>
+        <circle cx="45" cy="21" r="7" fill="#aa2031"/><circle cx="39" cy="30" r="7" fill="#e3463f"/><circle cx="52" cy="31" r="7" fill="#ce2833"/>
+        <path d="M37 27h1m11 1h1m-7-10h1" stroke="#fff1d2" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <h2 id="salutation">Gửi em,</h2>
+      <p>Từ xa, anh chúc em một mùa Giáng sinh thật ấm áp và bình an. Mong tối nay em được ăn món mình thích, nghe những bài nhạc thật hay và cười thật nhiều bên những người em quý.</p>
+      <p>Những ngày cuối năm, anh mong em có thời gian nghỉ ngơi, ngủ một giấc thật ngon và làm vài điều em thích mà lâu rồi chưa có dịp làm.</p>
+      <p>Chúc em bước sang năm mới với thật nhiều sức khỏe và may mắn. Mong những dự định em đang ấp ủ đều thuận lợi, những cố gắng của em được đền đáp và ngày nào cũng có một niềm vui nho nhỏ chờ em.</p>
+      <p class="sign">Noel vui nhé, em! <img src="heart.svg" alt=""></p>
+      <button class="red" id="gift">Mở quà của anh <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h20v5H2zm2 5v8h16v-8M12 8v13m0-13C1 8 5-3 12 8c7-11 11 0 0 0Z"/></svg></button>
+    </article>
+  </dialog>
+  <audio id="music" src="carol.m4a" loop preload="none"></audio>
+</body>
+</html>
